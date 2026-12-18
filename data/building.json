@@ -1,0 +1,1441 @@
+{
+ "project": {
+  "name": "Solenne",
+  "place": "Business Bay · Dubai",
+  "concept": true,
+  "action": "Book a viewing",
+  "disclaimer": "Solenne is a design concept and portfolio piece, not a real development. Images are AI-generated visualisations; areas are illustrative."
+ },
+ "light_states": [
+  "day",
+  "dusk",
+  "night"
+ ],
+ "light_labels": {
+  "day": "2:30 PM",
+  "dusk": "6:45 PM",
+  "night": "9:30 PM"
+ },
+ "arrival": {
+  "film": "media/film/arrival.mp4",
+  "poster": "media/key/arrival-poster.jpg",
+  "holds": [
+   {
+    "at": 0.02,
+    "title": "Solenne.",
+    "line": "Above it all. Business Bay, Dubai."
+   },
+   {
+    "at": 0.4,
+    "title": "Thirty-two storeys.",
+    "line": "Three residences. Two private ways home."
+   },
+   {
+    "at": 0.86,
+    "title": "Choose your way home.",
+    "line": "Hover the tower to explore."
+   }
+  ]
+ },
+ "explorer": {
+  "images": {
+   "day": "media/ext/explorer-day.jpg",
+   "dusk": "media/ext/explorer-dusk.jpg",
+   "night": "media/ext/explorer-night.jpg"
+  },
+  "phone": {
+   "day": "media/ext/phone-day.jpg",
+   "dusk": "media/ext/phone-dusk.jpg",
+   "night": "media/ext/phone-night.jpg"
+  },
+  "size": [
+   2560,
+   1440
+  ],
+  "zones": [
+   {
+    "id": "sky",
+    "label": "Sky Residences",
+    "floors": "L27 – 32",
+    "plate": "P2",
+    "journey": "sky",
+    "polygon": [
+     [
+      0.42227,
+      0.4394
+     ],
+     [
+      0.42227,
+      0.33333
+     ],
+     [
+      0.42969,
+      0.30556
+     ],
+     [
+      0.42969,
+      0.23611
+     ],
+     [
+      0.43008,
+      0.20833
+     ],
+     [
+      0.49023,
+      0.11944
+     ],
+     [
+      0.53008,
+      0.05347
+     ],
+     [
+      0.56914,
+      0.16667
+     ],
+     [
+      0.56914,
+      0.26736
+     ],
+     [
+      0.57773,
+      0.29514
+     ],
+     [
+      0.57852,
+      0.40827
+     ],
+     [
+      0.53711,
+      0.32708
+     ]
+    ],
+    "facts": [
+     "Six homes, one per floor",
+     "3 bedrooms · ~224 m² + 79 m² terrace",
+     "Private lift opens into your foyer"
+    ]
+   },
+   {
+    "id": "res",
+    "label": "Residences",
+    "floors": "L3 – 26",
+    "plate": "P1",
+    "journey": "res",
+    "polygon": [
+     [
+      0.42227,
+      0.4394
+     ],
+     [
+      0.53711,
+      0.32708
+     ],
+     [
+      0.57852,
+      0.40827
+     ],
+     [
+      0.57852,
+      0.77642
+     ],
+     [
+      0.53711,
+      0.76094
+     ],
+     [
+      0.42227,
+      0.78044
+     ]
+    ],
+    "facts": [
+     "Two homes per floor",
+     "1 bedroom · ~96 m²",
+     "2 bedrooms · ~124 m²",
+     "Burj Khalifa from every living room"
+    ],
+    "slices": [
+     [
+      [
+       0.42227,
+       0.76037
+      ],
+      [
+       0.53711,
+       0.73542
+      ],
+      [
+       0.57852,
+       0.75477
+      ],
+      [
+       0.57852,
+       0.77642
+      ],
+      [
+       0.53711,
+       0.76094
+      ],
+      [
+       0.42227,
+       0.78044
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.74031
+      ],
+      [
+       0.53711,
+       0.7099
+      ],
+      [
+       0.57852,
+       0.73311
+      ],
+      [
+       0.57852,
+       0.75477
+      ],
+      [
+       0.53711,
+       0.73542
+      ],
+      [
+       0.42227,
+       0.76037
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.72025
+      ],
+      [
+       0.53711,
+       0.68437
+      ],
+      [
+       0.57852,
+       0.71145
+      ],
+      [
+       0.57852,
+       0.73311
+      ],
+      [
+       0.53711,
+       0.7099
+      ],
+      [
+       0.42227,
+       0.74031
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.70019
+      ],
+      [
+       0.53711,
+       0.65885
+      ],
+      [
+       0.57852,
+       0.6898
+      ],
+      [
+       0.57852,
+       0.71145
+      ],
+      [
+       0.53711,
+       0.68437
+      ],
+      [
+       0.42227,
+       0.72025
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.68013
+      ],
+      [
+       0.53711,
+       0.63333
+      ],
+      [
+       0.57852,
+       0.66814
+      ],
+      [
+       0.57852,
+       0.6898
+      ],
+      [
+       0.53711,
+       0.65885
+      ],
+      [
+       0.42227,
+       0.70019
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.66007
+      ],
+      [
+       0.53711,
+       0.60781
+      ],
+      [
+       0.57852,
+       0.64648
+      ],
+      [
+       0.57852,
+       0.66814
+      ],
+      [
+       0.53711,
+       0.63333
+      ],
+      [
+       0.42227,
+       0.68013
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.64001
+      ],
+      [
+       0.53711,
+       0.58229
+      ],
+      [
+       0.57852,
+       0.62483
+      ],
+      [
+       0.57852,
+       0.64648
+      ],
+      [
+       0.53711,
+       0.60781
+      ],
+      [
+       0.42227,
+       0.66007
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.61995
+      ],
+      [
+       0.53711,
+       0.55677
+      ],
+      [
+       0.57852,
+       0.60317
+      ],
+      [
+       0.57852,
+       0.62483
+      ],
+      [
+       0.53711,
+       0.58229
+      ],
+      [
+       0.42227,
+       0.64001
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.59988
+      ],
+      [
+       0.53711,
+       0.53125
+      ],
+      [
+       0.57852,
+       0.58152
+      ],
+      [
+       0.57852,
+       0.60317
+      ],
+      [
+       0.53711,
+       0.55677
+      ],
+      [
+       0.42227,
+       0.61995
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.57982
+      ],
+      [
+       0.53711,
+       0.50573
+      ],
+      [
+       0.57852,
+       0.55986
+      ],
+      [
+       0.57852,
+       0.58152
+      ],
+      [
+       0.53711,
+       0.53125
+      ],
+      [
+       0.42227,
+       0.59988
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.55976
+      ],
+      [
+       0.53711,
+       0.48021
+      ],
+      [
+       0.57852,
+       0.5382
+      ],
+      [
+       0.57852,
+       0.55986
+      ],
+      [
+       0.53711,
+       0.50573
+      ],
+      [
+       0.42227,
+       0.57982
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.5397
+      ],
+      [
+       0.53711,
+       0.45469
+      ],
+      [
+       0.57852,
+       0.51655
+      ],
+      [
+       0.57852,
+       0.5382
+      ],
+      [
+       0.53711,
+       0.48021
+      ],
+      [
+       0.42227,
+       0.55976
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.51964
+      ],
+      [
+       0.53711,
+       0.42917
+      ],
+      [
+       0.57852,
+       0.49489
+      ],
+      [
+       0.57852,
+       0.51655
+      ],
+      [
+       0.53711,
+       0.45469
+      ],
+      [
+       0.42227,
+       0.5397
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.49958
+      ],
+      [
+       0.53711,
+       0.40365
+      ],
+      [
+       0.57852,
+       0.47323
+      ],
+      [
+       0.57852,
+       0.49489
+      ],
+      [
+       0.53711,
+       0.42917
+      ],
+      [
+       0.42227,
+       0.51964
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.47952
+      ],
+      [
+       0.53711,
+       0.37812
+      ],
+      [
+       0.57852,
+       0.45158
+      ],
+      [
+       0.57852,
+       0.47323
+      ],
+      [
+       0.53711,
+       0.40365
+      ],
+      [
+       0.42227,
+       0.49958
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.45946
+      ],
+      [
+       0.53711,
+       0.3526
+      ],
+      [
+       0.57852,
+       0.42992
+      ],
+      [
+       0.57852,
+       0.45158
+      ],
+      [
+       0.53711,
+       0.37812
+      ],
+      [
+       0.42227,
+       0.47952
+      ]
+     ],
+     [
+      [
+       0.42227,
+       0.4394
+      ],
+      [
+       0.53711,
+       0.32708
+      ],
+      [
+       0.57852,
+       0.40827
+      ],
+      [
+       0.57852,
+       0.42992
+      ],
+      [
+       0.53711,
+       0.3526
+      ],
+      [
+       0.42227,
+       0.45946
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "arrival",
+    "label": "Arrival",
+    "floors": "Ground",
+    "plate": "P0",
+    "journey": null,
+    "polygon": [
+     [
+      0.41094,
+      0.78236
+     ],
+     [
+      0.53711,
+      0.76094
+     ],
+     [
+      0.57812,
+      0.77628
+     ],
+     [
+      0.57812,
+      0.88958
+     ],
+     [
+      0.53711,
+      0.88958
+     ],
+     [
+      0.41094,
+      0.88472
+     ]
+    ],
+    "facts": [
+     "One canal-front drop-off",
+     "Residences lobby · private sky lobby",
+     "Concierge, day and night"
+    ]
+   }
+  ]
+ },
+ "cores": {
+  "A": {
+   "label": "Residences lifts",
+   "doors": "media/key/liftA-closed.jpg",
+   "from": "G"
+  },
+  "B": {
+   "label": "Private lift",
+   "doors": "media/key/liftB-closed.jpg",
+   "from": "G"
+  }
+ },
+ "journeys": {
+  "res": {
+   "label": "Residences",
+   "core": "A",
+   "floor": 18,
+   "steps": [
+    {
+     "clip": "media/film/FX0.mp4",
+     "line": "The Residences entrance, on the right."
+    },
+    {
+     "clip": "media/film/FB1a.mp4"
+    },
+    {
+     "pano": "LOBBY-A",
+     "yaw": -12,
+     "fov": 80,
+     "line": "The Residences lobby.",
+     "to": [
+      {
+       "yaw": -12,
+       "fov": 66,
+       "ms": 2200
+      },
+      {
+       "yaw": -30,
+       "fov": 50,
+       "ms": 2200
+      }
+     ]
+    },
+    {
+     "pano": "LIFTHALL-A",
+     "yaw": -140,
+     "fov": 72,
+     "line": "Two lifts, A1 and A2.",
+     "to": [
+      {
+       "yaw": -180,
+       "fov": 60,
+       "ms": 2000
+      },
+      {
+       "yaw": -180,
+       "fov": 46,
+       "ms": 1400
+      }
+     ]
+    },
+    {
+     "lift": "A",
+     "floor": 18
+    },
+    {
+     "pano": "LIFTLOBBY-P1",
+     "yaw": 0,
+     "fov": 48,
+     "line": "Level 18. Two homes per floor.",
+     "to": [
+      {
+       "yaw": 0,
+       "fov": 72,
+       "ms": 2600
+      }
+     ]
+    },
+    {
+     "choice": {
+      "prompt": "Two homes on every floor.",
+      "options": [
+       {
+        "label": "1 bedroom",
+        "yaw": -110,
+        "room": "U1-living"
+       },
+       {
+        "label": "2 bedrooms",
+        "yaw": 100,
+        "room": "U2-living"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "sky": {
+   "label": "Sky Residences",
+   "core": "B",
+   "floor": 30,
+   "room": "U3-living",
+   "steps": [
+    {
+     "clip": "media/film/FX0.mp4",
+     "line": "Your private entrance, on the left."
+    },
+    {
+     "clip": "media/film/FC1a.mp4"
+    },
+    {
+     "pano": "LOBBY-B",
+     "yaw": 9,
+     "fov": 80,
+     "line": "A lobby for six homes.",
+     "to": [
+      {
+       "yaw": 9,
+       "fov": 62,
+       "ms": 2600
+      },
+      {
+       "yaw": 9,
+       "fov": 46,
+       "ms": 1400
+      }
+     ]
+    },
+    {
+     "lift": "B",
+     "floor": 30
+    },
+    {
+     "pano": "U3-foyer",
+     "yaw": 0,
+     "fov": 50,
+     "line": "The lift opens at your door. It is your door.",
+     "to": [
+      {
+       "yaw": 0,
+       "fov": 72,
+       "ms": 2600
+      },
+      {
+       "yaw": 93,
+       "fov": 66,
+       "ms": 2000
+      },
+      {
+       "yaw": 93,
+       "fov": 38,
+       "ms": 1300
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "plates": [
+  {
+   "id": "P2",
+   "label": "Sky Residence",
+   "floors": "L27 – 32",
+   "images": {
+    "day": "media/plate/P2-day.jpg",
+    "dusk": "media/plate/P2-dusk.jpg",
+    "night": "media/plate/P2-night.jpg"
+   },
+   "size": [
+    2496,
+    1664
+   ],
+   "units": [
+    {
+     "id": "U3",
+     "type": "3 bedrooms",
+     "polygon": [
+      [
+       0.12,
+       0.33
+      ],
+      [
+       0.88,
+       0.33
+      ],
+      [
+       0.96,
+       0.87
+      ],
+      [
+       0.05,
+       0.87
+      ]
+     ]
+    }
+   ],
+   "hotspots": [
+    {
+     "n": "01",
+     "room": "U3-foyer",
+     "xy": [
+      0.467,
+      0.4795
+     ],
+     "polygon": [
+      [
+       0.369,
+       0.4199
+      ],
+      [
+       0.567,
+       0.4199
+      ],
+      [
+       0.5691,
+       0.5417
+      ],
+      [
+       0.3627,
+       0.5417
+      ]
+     ]
+    },
+    {
+     "n": "02",
+     "room": "U3-living",
+     "xy": [
+      0.7024,
+      0.5147
+     ],
+     "polygon": [
+      [
+       0.567,
+       0.4199
+      ],
+      [
+       0.8259,
+       0.4199
+      ],
+      [
+       0.8472,
+       0.6161
+      ],
+      [
+       0.5704,
+       0.6161
+      ]
+     ]
+    },
+    {
+     "n": "03",
+     "room": "U3-dining",
+     "xy": [
+      0.2303,
+      0.5147
+     ],
+     "polygon": [
+      [
+       0.1102,
+       0.4199
+      ],
+      [
+       0.369,
+       0.4199
+      ],
+      [
+       0.3588,
+       0.6161
+      ],
+      [
+       0.082,
+       0.6161
+      ]
+     ]
+    },
+    {
+     "n": "04",
+     "room": "U3-terrace",
+     "xy": [
+      0.3112,
+      0.3789
+     ],
+     "polygon": [
+      [
+       0.1218,
+       0.3389
+      ],
+      [
+       0.891,
+       0.3389
+      ],
+      [
+       0.9286,
+       0.6161
+      ],
+      [
+       0.8472,
+       0.6161
+      ],
+      [
+       0.8259,
+       0.4199
+      ],
+      [
+       0.1102,
+       0.4199
+      ]
+     ]
+    },
+    {
+     "n": "05",
+     "room": "U3-master",
+     "xy": [
+      0.8168,
+      0.7247
+     ],
+     "polygon": [
+      [
+       0.6844,
+       0.6161
+      ],
+      [
+       0.9286,
+       0.6161
+      ],
+      [
+       0.9591,
+       0.8413
+      ],
+      [
+       0.6968,
+       0.8413
+      ]
+     ]
+    },
+    {
+     "n": "06",
+     "room": "U3-mbath",
+     "xy": [
+      0.6313,
+      0.7247
+     ],
+     "polygon": [
+      [
+       0.5704,
+       0.6161
+      ],
+      [
+       0.6844,
+       0.6161
+      ],
+      [
+       0.6968,
+       0.8413
+      ],
+      [
+       0.5744,
+       0.8413
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "label": "Residences floor",
+   "floors": "L3 – 26",
+   "images": {
+    "day": "media/plate/P1-day.jpg",
+    "dusk": "media/plate/P1-dusk.jpg",
+    "night": "media/plate/P1-night.jpg"
+   },
+   "size": [
+    2496,
+    1664
+   ],
+   "units": [
+    {
+     "id": "U1",
+     "type": "1 bedroom",
+     "polygon": [
+      [
+       0.12,
+       0.35
+      ],
+      [
+       0.365,
+       0.35
+      ],
+      [
+       0.36,
+       0.87
+      ],
+      [
+       0.05,
+       0.84
+      ]
+     ]
+    },
+    {
+     "id": "U2",
+     "type": "2 bedrooms",
+     "polygon": [
+      [
+       0.56,
+       0.35
+      ],
+      [
+       0.87,
+       0.35
+      ],
+      [
+       0.96,
+       0.84
+      ],
+      [
+       0.585,
+       0.87
+      ]
+     ]
+    }
+   ],
+   "hotspots": [
+    {
+     "n": "01",
+     "room": "LIFTLOBBY-P1",
+     "xy": [
+      0.4677,
+      0.4038
+     ],
+     "polygon": [
+      [
+       0.3722,
+       0.3486
+      ],
+      [
+       0.5649,
+       0.3486
+      ],
+      [
+       0.5671,
+       0.4613
+      ],
+      [
+       0.3664,
+       0.4613
+      ]
+     ]
+    },
+    {
+     "n": "02",
+     "room": "U1-living",
+     "xy": [
+      0.2308,
+      0.5073
+     ],
+     "polygon": [
+      [
+       0.1102,
+       0.4184
+      ],
+      [
+       0.3686,
+       0.4184
+      ],
+      [
+       0.3592,
+       0.6021
+      ],
+      [
+       0.0839,
+       0.6021
+      ]
+     ]
+    },
+    {
+     "n": "03",
+     "room": "U1-bed",
+     "xy": [
+      0.1515,
+      0.7171
+     ],
+     "polygon": [
+      [
+       0.0839,
+       0.6021
+      ],
+      [
+       0.2459,
+       0.6021
+      ],
+      [
+       0.2246,
+       0.8413
+      ],
+      [
+       0.0497,
+       0.8413
+      ]
+     ]
+    },
+    {
+     "n": "04",
+     "room": "U2-living",
+     "xy": [
+      0.7405,
+      0.5073
+     ],
+     "polygon": [
+      [
+       0.5662,
+       0.4184
+      ],
+      [
+       0.9007,
+       0.4184
+      ],
+      [
+       0.9261,
+       0.6021
+      ],
+      [
+       0.5698,
+       0.6021
+      ]
+     ]
+    },
+    {
+     "n": "05",
+     "room": "U2-master",
+     "xy": [
+      0.8663,
+      0.7171
+     ],
+     "polygon": [
+      [
+       0.7803,
+       0.6021
+      ],
+      [
+       0.9261,
+       0.6021
+      ],
+      [
+       0.9591,
+       0.8413
+      ],
+      [
+       0.8017,
+       0.8413
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P0",
+   "label": "Arrival",
+   "floors": "Ground",
+   "images": {
+    "day": "media/plate/P0-day.jpg",
+    "dusk": "media/plate/P0-dusk.jpg",
+    "night": "media/plate/P0-night.jpg"
+   },
+   "size": [
+    2496,
+    1664
+   ],
+   "units": [],
+   "hotspots": [
+    {
+     "n": "01",
+     "room": "LOBBY-A",
+     "xy": [
+      0.7644,
+      0.5358
+     ],
+     "polygon": [
+      [
+       0.6053,
+       0.3401
+      ],
+      [
+       0.9375,
+       0.3401
+      ],
+      [
+       0.9455,
+       0.7584
+      ],
+      [
+       0.5675,
+       0.7584
+      ]
+     ]
+    },
+    {
+     "n": "02",
+     "room": "LOBBY-B",
+     "xy": [
+      0.2232,
+      0.6311
+     ],
+     "polygon": [
+      [
+       0.1109,
+       0.5128
+      ],
+      [
+       0.3822,
+       0.5128
+      ],
+      [
+       0.3442,
+       0.7584
+      ],
+      [
+       0.0521,
+       0.7584
+      ]
+     ]
+    },
+    {
+     "n": "03",
+     "room": "LIFTHALL-A",
+     "polygon": [
+      [
+       0.409,
+       0.3401
+      ],
+      [
+       0.6053,
+       0.3401
+      ],
+      [
+       0.5964,
+       0.4385
+      ],
+      [
+       0.3937,
+       0.4385
+      ]
+     ],
+     "xy": [
+      0.5012,
+      0.3886
+     ]
+    }
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "id": "U3-living",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Living room",
+   "pano": "U3-living"
+  },
+  {
+   "id": "U3-foyer",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Foyer gallery",
+   "pano": "U3-foyer"
+  },
+  {
+   "id": "U3-dining",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Dining & kitchen",
+   "pano": "U3-dining"
+  },
+  {
+   "id": "U3-terrace",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Wrap terrace",
+   "pano": "U3-terrace"
+  },
+  {
+   "id": "U3-master",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Master suite",
+   "pano": "U3-master"
+  },
+  {
+   "id": "U3-mbath",
+   "unit": "U3",
+   "floor": "L30",
+   "label": "Master bath",
+   "pano": "U3-mbath"
+  },
+  {
+   "id": "U2-living",
+   "unit": "U2",
+   "floor": "L18",
+   "label": "Living & dining",
+   "pano": "U2-living"
+  },
+  {
+   "id": "U2-master",
+   "unit": "U2",
+   "floor": "L18",
+   "label": "Master bedroom",
+   "pano": "U2-master"
+  },
+  {
+   "id": "U1-living",
+   "unit": "U1",
+   "floor": "L18",
+   "label": "Living & kitchen",
+   "pano": "U1-living"
+  },
+  {
+   "id": "U1-bed",
+   "unit": "U1",
+   "floor": "L18",
+   "label": "Bedroom",
+   "pano": "U1-bed"
+  },
+  {
+   "id": "LIFTLOBBY-P1",
+   "unit": null,
+   "floor": "L18",
+   "label": "Lift lobby",
+   "pano": "LIFTLOBBY-P1"
+  },
+  {
+   "id": "LOBBY-A",
+   "unit": null,
+   "floor": "G",
+   "label": "Residences lobby",
+   "pano": "LOBBY-A"
+  },
+  {
+   "id": "LIFTHALL-A",
+   "unit": null,
+   "floor": "G",
+   "label": "Residences lift hall",
+   "pano": "LIFTHALL-A"
+  },
+  {
+   "id": "LOBBY-B",
+   "unit": null,
+   "floor": "G",
+   "label": "Private sky lobby",
+   "pano": "LOBBY-B"
+  }
+ ],
+ "units": {
+  "U1": {
+   "type": "1 bedroom",
+   "area": "~96 m² + 19 m² balcony",
+   "floors": "L3 – 26",
+   "lift": "Residences lifts",
+   "plan": "media/plan/U1.jpg",
+   "flat": "media/flat/U1-living.jpg",
+   "start": "U1-living"
+  },
+  "U2": {
+   "type": "2 bedrooms",
+   "area": "~124 m² + 24 m² balcony",
+   "floors": "L3 – 26",
+   "lift": "Residences lifts",
+   "plan": "media/plan/U2.jpg",
+   "flat": "media/flat/U2-living.jpg",
+   "start": "U2-living"
+  },
+  "U3": {
+   "type": "3 bedrooms",
+   "area": "~224 m² + 79 m² terrace",
+   "floors": "L27 – 32",
+   "lift": "Private lift into the foyer",
+   "plan": "media/plan/U3.jpg",
+   "flat": "media/flat/U3-living.jpg",
+   "start": "U3-living"
+  }
+ },
+ "skyline": [
+  {
+   "id": "low",
+   "label": "Low · L3 – 10",
+   "pano": "SKY-low",
+   "view": "media/view/low.jpg"
+  },
+  {
+   "id": "mid",
+   "label": "Mid · L11 – 26",
+   "pano": "SKY-mid",
+   "view": "media/view/mid.jpg"
+  },
+  {
+   "id": "high",
+   "label": "Sky · L27 – 32",
+   "pano": "SKY-high",
+   "view": "media/view/high.jpg"
+  }
+ ]
+}
