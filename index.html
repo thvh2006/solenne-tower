@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solenne · Business Bay, Dubai — a residential tower concept</title>
+<meta name="description" content="Solenne is a 32-storey residential tower concept on the Dubai Water Canal: explore the tower, ride the private lift and walk every residence in 360°.">
+<meta name="theme-color" content="#14110E">
+<meta property="og:title" content="Solenne · Business Bay, Dubai">
+<meta property="og:description" content="A 32-storey residential tower concept. Explore floor by floor, room by room.">
+<meta property="og:image" content="media/ext/explorer-dusk.jpg">
+<link rel="preload" as="image" href="media/key/arrival-poster.jpg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#explore">Skip to the tower</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">Solenne</div>
+  <div class="loader-bar"><i id="loaderBar"></i></div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Solenne, back to top">Solenne</a>
+  <nav class="pills" aria-label="Sections">
+    <a href="#explore">Tower</a>
+    <a href="#floors">Floors</a>
+    <a href="#view">The view</a>
+    <a href="#residences">Residences</a>
+  </nav>
+  <a class="btn btn-solid" href="#book">Book a viewing</a>
+</header>
+
+<main id="top">
+  <!-- S1 Arrival film, scrubbed by scroll -->
+  <section class="arrival" id="arrival" aria-label="Arrival film">
+    <div class="arrival-stage">
+      <img class="arrival-poster" id="arrivalPoster" src="media/key/arrival-poster.jpg" alt="Aerial view at dusk over the Dubai Water Canal toward the Solenne tower and Burj Khalifa">
+      <video class="arrival-video" id="arrivalVideo" muted playsinline preload="auto" aria-hidden="true"></video>
+      <div class="shade"></div>
+      <div class="holds" id="holds"></div>
+      <div class="scroll-cue" id="scrollCue"><span>Scroll</span><i></i></div>
+    </div>
+  </section>
+
+  <!-- S2 Tower explorer -->
+  <section class="explorer" id="explore" aria-labelledby="exploreTitle">
+    <div class="explorer-figure" id="explorerFigure">
+      <div class="layers" id="explorerLayers"></div>
+      <svg class="zones" id="zones" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Tower zones"></svg>
+      <div class="zone-card" id="zoneCard" hidden></div>
+    </div>
+    <div class="explorer-ui">
+      <h2 id="exploreTitle" class="eyebrow">Explore the tower</h2>
+      <p class="lede">Hover a band of the tower. Each one has its own way home.</p>
+      <ul class="zone-list" id="zoneList"></ul>
+      <div class="light" data-light-for="explorer">
+        <label for="lightExplorer">Light</label>
+        <input id="lightExplorer" type="range" min="0" max="1" step="0.01" value="0.5">
+        <output id="lightExplorerOut">6:45 PM</output>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 Floor explorer -->
+  <section class="floors" id="floors" aria-labelledby="floorsTitle">
+    <div class="section-head">
+      <h2 id="floorsTitle" class="title">Floor by floor</h2>
+      <p class="lede">Open any floor. Numbered rooms open in 360°.</p>
+      <div class="tabs" role="tablist" id="plateTabs"></div>
+    </div>
+    <div class="plate-figure" id="plateFigure">
+      <div class="layers" id="plateLayers"></div>
+      <svg class="units" id="unitsSvg" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+      <div class="hotspots" id="hotspots"></div>
+    </div>
+    <div class="plate-foot">
+      <div class="unit-legend" id="unitLegend"></div>
+      <div class="light" data-light-for="plate">
+        <label for="lightPlate">Light</label>
+        <input id="lightPlate" type="range" min="0" max="1" step="0.01" value="0.5">
+        <output id="lightPlateOut">6:45 PM</output>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 View from your floor -->
+  <section class="view" id="view" aria-labelledby="viewTitle">
+    <div class="view-stage" id="skyStage"></div>
+    <div class="view-ui">
+      <h2 id="viewTitle" class="title">The view from your floor</h2>
+      <p class="lede">Drag to look across the city. Pick a height.</p>
+      <div class="tabs" role="tablist" id="skyTabs"></div>
+      <p class="compass" id="skyCompass" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- S7 Compare -->
+  <section class="residences" id="residences" aria-labelledby="resTitle">
+    <div class="section-head">
+      <h2 id="resTitle" class="title">The residences</h2>
+      <div class="tabs" role="tablist" id="unitTabs"></div>
+    </div>
+    <div class="compare" id="compare"></div>
+  </section>
+
+  <!-- S8 Book -->
+  <section class="book" id="book" aria-labelledby="bookTitle">
+    <div class="book-inner">
+      <h2 id="bookTitle" class="title">Book a viewing</h2>
+      <p class="lede">A private walk-through of the residence of your choice.</p>
+      <form id="bookForm" class="form" action="#" method="post" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Residence
+          <select name="unit"><option>1 bedroom</option><option>2 bedrooms</option><option selected>3 bedrooms · Sky Residence</option></select>
+        </label>
+        <label>Preferred date<input name="date" type="date"></label>
+        <button class="btn btn-solid" type="submit">Request a viewing</button>
+        <p class="form-note" id="formNote" role="status">Demo form: this concept sends no data.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand">Solenne</p>
+  <p id="disclaimer"></p>
+</footer>
+
+<!-- Journey overlay: films + lift ride -->
+<div class="journey" id="journey" role="dialog" aria-modal="true" aria-label="Journey" hidden>
+  <video id="journeyVideoA" class="jv" muted playsinline preload="auto"></video>
+  <video id="journeyVideoB" class="jv" muted playsinline preload="auto"></video>
+  <div class="journey-pano" id="journeyPano"></div>
+  <div class="lift" id="lift" hidden>
+    <img id="liftDoors" alt="">
+    <div class="lift-counter"><span id="liftFloor">G</span><small id="liftLabel"></small></div>
+  </div>
+  <p class="journey-line" id="journeyLine"></p>
+  <div class="choice" id="choice" hidden></div>
+  <button class="close" id="journeyClose" aria-label="Close journey">Skip</button>
+</div>
+
+<!-- Room viewer (360) -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Room viewer" hidden>
+  <div class="viewer-stage" id="viewerStage"><img class="viewer-fallback" id="viewerFallback" alt=""></div>
+  <div class="viewer-top">
+    <p class="viewer-where" id="viewerWhere"></p>
+    <p class="compass" id="viewerCompass"></p>
+    <button class="close" id="viewerClose" aria-label="Close room viewer">Close</button>
+  </div>
+  <div class="viewer-bottom">
+    <div class="room-pills" id="roomPills"></div>
+    <div class="viewer-actions">
+      <button class="btn" id="viewerFloor">See the whole floor</button>
+      <a class="btn btn-solid" href="#book" id="viewerBook">Book a viewing</a>
+    </div>
+  </div>
+  <p class="hint" id="viewerHint">Drag to look around</p>
+</div>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
